@@ -36,3 +36,29 @@ Au caractère Ligne:3 : 1
     + FullyQualifiedErrorId : NativeCommandError
  
 (Use `node --trace-deprecation ...` to show where the warning was created)
+Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
+2026-12-16T20:02:35.819Z [Rudder] error: Response error code: ENOTFOUND
+2026-12-16T20:02:35.822Z [Rudder] error: Error: ENOTFOUND
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:1684:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:5221:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:7293:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+Caused by: Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
