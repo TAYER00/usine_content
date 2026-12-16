@@ -1,0 +1,9 @@
+je vais vous montrer via le fichier txt "ecom.txt" tout les infos que j'ai collecté , 
+notre objective maintenant et de traduire les petits projet aux automatisations complementaire pour automatiser 
+la plupart des etapes qui se repetent et moi je vais just verifier ou bien diagnostiquer , 
+via les message ou bien signs de validité chaque de chaque etapes ou bien d'erreure , 
+pour commencer cela vous deverez detecter les operations qui se repete ou bien qui peuvents etre automatiser , 
+pour chaque une on doit creer un projet Ai ou bien des tools d'automatisation convenable qui vont se fonctionner on ordre des prompt , 
+sachant que j'ai un abonnement claude ai PRO alors vous pouvez utiliser et installer des skills convenable pour chaque petit projet comme [https://github.com/mattpocock/skills.git](https://github.com/mattpocock/skills.git) , [https://github.com/n8n-io/n8n/tree/master](https://github.com/n8n-io/n8n/tree/master)
+
+j'aurai la possibilité de garder mon projet en local dans un folder "e-commerce_projet"

@@ -1,0 +1,253 @@
+Oui. Garde ce tableau comme tableau de bord, et utilise les explications en dessous pour exécuter chaque mini-projet sans te disperser.
+
+| # | Mini-projet | Livrable concret | Durée | Dépend de |
+|---|---|---|---|---|
+| 1 | Positionnement | Une niche, un client idéal, une promesse en une phrase | 3–5 jours | Rien |
+| 2 | Offre | Un pack gratuit, un produit d’entrée, un service principal | 3–5 jours | Projet 1 |
+| 3 | Identité visuelle | Un nom, un logo simple, une bio, un lien | 2 jours | Projets 1–2 |
+| 4 | Usine à contenu | 10 premiers contenus prêts, un calendrier de 30 jours | 7 jours | Projets 1–3 |
+| 5 | Aimant à prospects | Un guide ou un audit gratuit pour capter des contacts | 5 jours | Projet 1 |
+| 6 | Tunnel de vente | Un lien Linktree, une page WhatsApp, un message de qualification | 3 jours | Projets 2 et 5 |
+| 7 | Produit numérique | Un template ou un guide à 200–500 MAD | 10–14 jours | Projet 2 |
+| 8 | Service principal | Le Pack Lancement COD prêt à être vendu | 10–14 jours | Projets 2 et 6 |
+| 9 | Preuve et automatisation | 3 témoignages, un tableau de suivi, des réponses IA | En continu | Premiers clients |
+
+## Mini-projet 1 — Positionnement
+
+C’est la fondation. Tu ne cherches pas à plaire à tout le monde, tu cherches à être le choix évident pour un type de personne précis.
+
+Tu dois écrire noir sur blanc :
+
+- La niche : par exemple, les vendeurs COD marocains qui débutent.
+- Le client idéal : son activité, son budget, son problème principal.
+- La promesse : “J’aide les vendeurs COD à augmenter leurs commandes confirmées grâce à des pages produits et des créas qui inspirent confiance.”
+- La preuve : pourquoi tu es crédible, même si tu débutes.
+
+Le livrable est une seule page. Si tu ne peux pas expliquer ton positionnement en une phrase, tu n’es pas prêt à passer à la suite.
+
+## Mini-projet 2 — Offre
+
+Une offre, ce n’est pas un prix. C’est une promesse, un contenu et un délai.
+
+Tu construis trois niveaux :
+
+- **Gratuit** : un guide court ou un audit de 15 minutes.
+- **Entrée** : un template ou un mini-guide à 200–500 MAD.
+- **Principal** : le Pack Lancement COD à 1 500–3 500 MAD.
+
+Pour chaque niveau, note ce que le client obtient, combien de temps ça te prend et quelle marge tu fais. Si ton offre principale te prend 20 heures pour 1 500 MAD, elle n’est pas rentable. Remonte le prix ou réduis le périmètre.
+
+## Mini-projet 3 — Identité visuelle
+
+Ce projet doit prendre deux jours, pas deux semaines. Tu n’as pas besoin d’une marque parfaite pour vendre.
+
+Fais simple :
+
+- Un nom clair et facile à prononcer.
+- Un logo textuel, pas un logo complexe.
+- Une bio qui dit qui tu aides et quel résultat tu apportes.
+- Un lien unique vers WhatsApp ou une page de contact.
+- Une palette de deux couleurs et une police.
+
+Le but est d’être reconnaissable et crédible, pas de gagner un concours de design. Un bon positionnement avec un logo moyen vend mieux qu’un beau logo sans offre.
+
+## Mini-projet 4 — Usine à contenu
+
+C’est ton moteur de visibilité. Tu ne publies pas au hasard : tu produis en batch, puis tu publies.
+
+Prépare 10 contenus autour de quatre piliers :
+
+- Éducation : erreurs, méthodes, chiffres du COD.
+- Preuve : résultats, avant/après, captures.
+- Coulisses : ton parcours, tes tests, ce que tu apprends.
+- Opinion : ce que les autres n’osent pas dire sur le e-commerce marocain.
+
+Pour chaque contenu, écris l’accroche, le corps, l’appel à l’action et le visuel. Utilise Claude pour les scripts et Canva pour les visuels. Vise 4 à 5 publications par semaine, dont 2 à 3 Reels.
+
+Le KPI n’est pas le nombre de vues. C’est le nombre de sauvegardes, de partages et de messages reçus.
+
+## Mini-projet 5 — Aimant à prospects
+
+Un aimant à prospects est un contenu gratuit que ton client idéal veut absolument télécharger. Il capture un contact et te permet de relancer.
+
+Trois exemples adaptés à ta niche :
+
+- “Les 7 erreurs qui font refuser tes colis COD.”
+- “Le template de page produit qui inspire confiance.”
+- “Le script de confirmation WhatsApp en 5 messages.”
+
+Tu le crées une fois, tu le mets derrière un formulaire simple, et tu l’envoies automatiquement. Sans aimant, tu publies, tu obtiens des vues, puis tu perds tout le monde.
+
+## Mini-projet 6 — Tunnel de vente
+
+C’est le chemin entre “je te découvre” et “je te paie”. Il doit être court et sans friction.
+
+Tu as besoin de :
+
+- Un lien unique dans ta bio.
+- Un message WhatsApp ou DM qui qualifie : activité, produit, budget, problème.
+- Une page ou un PDF qui présente ton offre.
+- Un prix clair et un délai.
+- Un suivi pour les personnes qui hésitent.
+
+Le tunnel ne doit pas dépendre de toi 24 heures sur 24. Utilise des réponses enregistrées, des messages types et un tableau de suivi. Tu peux automatiser la première réponse avec l’IA, mais garde la conversation importante pour toi.
+
+## Mini-projet 7 — Produit numérique
+
+C’est ton produit à faible coût, qui crée de la confiance et te rapporte un premier revenu sans logistique.
+
+Choisis un seul format :
+
+- Un template de page produit COD.
+- Un pack de 20 créas publicitaires.
+- Un guide PDF de 15–20 pages.
+- Un tableau de suivi des commandes et des confirmations.
+
+Le produit doit résoudre un problème précis, pas “tout le e-commerce”. Vends-le à 200–500 MAD. Le but n’est pas de devenir riche avec ce produit : c’est de prouver que des gens paient pour ta valeur et de financer ton service principal.
+
+## Mini-projet 8 — Service principal
+
+C’est là que se trouve ton vrai revenu. Le Pack Lancement COD doit être standardisé pour que tu puisses le vendre plusieurs fois sans repartir de zéro.
+
+Le pack contient :
+
+- Une page produit ou une landing page.
+- 5 à 10 créas publicitaires.
+- Les scripts de confirmation WhatsApp.
+- Les fiches produits et arguments de vente.
+- Un mini-tableau de suivi.
+- Une option de configuration de la boutique.
+
+Tu factures 1 500 à 3 500 MAD. L’IA produit 60 à 70% du travail : textes, scripts, variations de créas, réponses clients. Toi, tu fais le diagnostic, la relation client et le contrôle qualité.
+
+## Mini-projet 9 — Preuve et automatisation
+
+Ce projet ne se termine jamais vraiment. Il améliore tout le reste.
+
+Tu collectes :
+
+- Trois témoignages clients, avec des chiffres si possible.
+- Des captures de résultats avant/après.
+- Un tableau de suivi de tes prospects et de tes ventes.
+- Des réponses types pour WhatsApp et les DM.
+- Des automatisations avec n8n ou des modèles Claude pour les tâches répétitives.
+
+La preuve sociale est ce qui transforme un débutant en personne crédible. Et l’automatisation est ce qui te permet de tenir avec un emploi à temps plein, sans devenir esclave de ton side hustle.
+
+## Le fil conducteur
+
+Les projets 1 à 3 te rendent clair. Les projets 4 à 6 te rendent visible et joignable. Les projets 7 à 9 te rendent rentable et durable. La distribution reste le vrai obstacle : créer un produit est devenu facile, mais le faire voir et le faire acheter est ce qui te distinguera .
+
+
+Tu n’as pas besoin de montrer ton visage, mais tu dois montrer quelque chose de reconnaissable :
+
+Ton écran et tes analyses.
+
+Tes mains qui manipulent un produit ou un clavier.
+
+Des captures de boutiques, de pubs et de résultats.
+
+Des textes forts sur fond propre.
+
+Une voix off, la tienne ou une voix IA.
+
+Un personnage graphique ou un mascotte simple.
+
+Le piège du faceless, c’est de devenir générique. Comme tout le monde peut produire sans visage, ton avantage doit être la spécificité : une niche claire, un angle tranchant et un style visuel impossible à confondre.
+
+Mini-projet 3 bis — Le brand book
+Ajoute ce projet après l’identité visuelle. C’est ton mini-projet 10, ou ton projet 3 bis.
+
+Tu dois définir noir sur blanc :
+
+Palette : deux couleurs principales et une couleur d’accent.
+
+Typographie : une police pour les titres, une pour le texte.
+
+Format signature : par exemple, un cadre avec une barre de progression, un fond sombre, des captures d’écran annotées.
+
+Ton de voix : direct, cash, pédagogique, sans hype.
+
+Signature sonore : un même style de musique ou un même effet de transition.
+
+Structure de Reel : accroche en 2 secondes, problème, preuve, solution, appel à l’action.
+
+Ce que tu ne fais jamais : pas de promesses de richesse facile, pas de visages, pas de tendances qui ne correspondent pas à ta niche.
+
+Ce document t’évite de redécider ton style à chaque post. C’est ce qui construit une marque, pas un seul contenu viral.
+
+Les trois piliers faceless
+Pour une marque sans visage, les formats qui fonctionnent le mieux sont généralement :
+
+La démonstration : tu montres un produit, une page, une pub ou un résultat.
+
+L’éducation : tu expliques une erreur, une méthode, un chiffre.
+
+La preuve sociale : tu montres des avis, des captures, des avant/après.
+
+Tu peux décliner ces piliers pour ta niche COD :
+
+“Pourquoi cette page produit ne convertit pas” avec capture d’écran.
+
+“Les 3 erreurs de confirmation WhatsApp” avec texte à l’écran.
+
+“Avant/après d’une créa publicitaire” avec annotations.
+
+“Combien coûte vraiment un colis refusé” avec un calcul simple.
+
+“Le script de relance qui récupère les paniers abandonnés” avec voix off.
+
+Trois piliers suffisent. Si tu en as dix, tu n’as pas de marque.
+
+Comment étudier les e-brands sans copier
+Tu veux t’inspirer des profils qui surfent sur les changements de génération. Fais-le méthodiquement, pas en scrollant au hasard.
+
+Crée un tableau de veille avec cinq colonnes :
+
+Compte	Niche	Format	Ce qui accroche	Ce que je peux adapter
+Exemple	E-commerce COD	Reel capture d’écran	Accroche chiffrée	Le rythme, pas le contenu
+Chaque semaine, analyse 5 comptes :
+
+Un compte de ta niche au Maroc.
+
+Un compte de ta niche à l’international.
+
+Un compte d’une autre niche mais avec un format fort.
+
+Un compte qui utilise l’IA de façon intéressante.
+
+Un compte qui construit une communauté, pas juste des vues.
+
+Tu ne copies pas les visuels. Tu décodes la structure : l’accroche, le rythme, la preuve, l’appel à l’action. C’est ça qui se transpose.
+
+Le rythme de veille
+Une heure par semaine suffit :
+
+20 minutes à sauvegarder 10 contenus qui ont marché.
+
+20 minutes à noter pourquoi ils ont marché.
+
+20 minutes à adapter une idée à ta niche.
+
+Ne passe pas tes journées à regarder les tendances. La veille doit nourrir l’exécution, pas la remplacer. Et souviens-toi : sans visage, l’écriture et la structure font tout le travail de conviction.
+
+Ce que ça donne dans ton plan
+Projet 3 : identité visuelle simple.
+
+Projet 3 bis : brand book avec palette, ton, formats et signatures.
+
+Projet 4 : usine à contenu adaptée au faceless, avec captures, voix off et textes à l’écran.
+
+Projet 9 : preuve sociale et automatisation, avec un système de veille hebdomadaire.
+
+Projet 10 : veille tendances et e-brands, une heure par semaine.
+
+pour respecter les normes d’un e-commerce durable, il te manque quatre briques :
+
+Cadre légal et confiance : statut, conditions de vente, politique de retour, factures, protection des données clients.
+
+Paiement et checkout : COD, mais aussi paiement digital. Au Maroc, Stripe n’est pas disponible et le CMI ne prend plus de nouveaux marchands depuis fin 2024 ; il faut prévoir PayPal ou une plateforme “merchant of record”.
+
+Rétention : WhatsApp, email, relances, programme de fidélité. Acquérir un client coûte plus cher que le faire revenir.
+
+Opérations et qualité : délais, retours, service client, suivi des commandes.
