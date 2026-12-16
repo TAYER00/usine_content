@@ -1,24 +1,24 @@
 {
-  "_note": "Sauvegarde locale condensee du workflow n8n (reference rapide). Le system prompt complet de l'agent est dans system_prompt.md. Pour re-importer tel quel, exporter depuis l'interface n8n (menu du workflow > Download).",
+  "_note": "Sauvegarde locale condensee (reference rapide, reflete l'etat reel au 2026-12-16 17:30). Pour re-importer tel quel, exporter depuis l'interface n8n (menu du workflow > Download).",
   "id": "HTliM3G3SaOXQFLi",
   "name": "Tunnel de vente - Qualification auto",
   "url": "http://localhost:5678/workflow/HTliM3G3SaOXQFLi",
-  "description": "Qualifie chaque message WhatsApp entrant via Claude (activite, budget, probleme, categorie chaud/tiede/froid), enregistre le lead dans la Data Table leads, repond automatiquement avec un message de premiere reponse, et alerte par email les leads chauds.",
+  "description": "Qualifie chaque message WhatsApp entrant via Gemini (activite, budget, probleme, categorie chaud/tiede/froid), enregistre le lead dans la Data Table leads, repond automatiquement avec un message de premiere reponse, et alerte par email les leads chauds.",
   "dataTables": {
     "leads": "MoQW18iCNMDJvYIj"
   },
   "nodes_summary": [
     "Message WhatsApp recu (whatsAppTrigger) -> credential a brancher: WhatsApp Trigger (Meta app Client ID/Secret)",
-    "Qualification lead WhatsApp (AI Agent) + Anthropic Chat Model (credential: Anthropic API key) + Memoire conversation (session = numero WhatsApp) + Structured Output Parser",
+    "Qualification lead WhatsApp (AI Agent) + Google Gemini Chat Model (credential: Google Gemini(PaLM) Api account, deja branchee) + Memoire conversation (session = numero WhatsApp) + Structured Output Parser -> sortie dans $json.output.*",
     "Router par categorie (Switch): chaud / tiede+froid / fallback 'A verifier manuellement'",
-    "chaud -> Alerter lead chaud (Gmail, credential: Gmail OAuth2, destinataire a renseigner) + Enregistrer lead chaud (Data Table leads, statut=a_contacter) + Repondre sur WhatsApp chaud (credential: WhatsApp Business Cloud, phoneNumberId a renseigner)",
+    "chaud -> Alerter lead chaud (Gmail, sendTo: issatair6@gmail.com, credential Gmail OAuth2 MANQUANTE) + Enregistrer lead chaud (Data Table leads, statut=a_contacter) + Repondre sur WhatsApp chaud (credential WhatsApp Business Cloud MANQUANTE, phoneNumberId a renseigner)",
     "tiede/froid -> Enregistrer lead (Data Table leads, statut=suivi_automatique) + Repondre sur WhatsApp (meme credential WhatsApp)",
     "fallback -> Logger a verifier manuellement (Data Table leads, statut=a_verifier_manuellement)"
   ],
   "connections": {
     "Message WhatsApp recu": { "main": [[{ "node": "Qualification lead WhatsApp", "type": "main", "index": 0 }]] },
     "Qualification lead WhatsApp": { "main": [[{ "node": "Router par categorie", "type": "main", "index": 0 }]] },
-    "Anthropic Chat Model": { "ai_languageModel": [[{ "node": "Qualification lead WhatsApp", "type": "ai_languageModel", "index": 0 }]] },
+    "Google Gemini Chat Model": { "ai_languageModel": [[{ "node": "Qualification lead WhatsApp", "type": "ai_languageModel", "index": 0 }]] },
     "Memoire conversation": { "ai_memory": [[{ "node": "Qualification lead WhatsApp", "type": "ai_memory", "index": 0 }]] },
     "Structured Output Parser": { "ai_outputParser": [[{ "node": "Qualification lead WhatsApp", "type": "ai_outputParser", "index": 0 }]] },
     "Router par categorie": {
@@ -28,5 +28,11 @@
         [{ "node": "Logger a verifier manuellement", "type": "main", "index": 0 }]
       ]
     }
-  }
+  },
+  "system_requirements": [
+    "Credential WhatsApp Trigger (Meta Client ID/Secret) sur 'Message WhatsApp recu' - MANQUANTE",
+    "Credential WhatsApp Business Cloud (token) sur les 2 noeuds 'Repondre sur WhatsApp' + renseigner phoneNumberId - MANQUANTE",
+    "Credential Gmail OAuth2 sur 'Alerter lead chaud' - MANQUANTE",
+    "Pas encore teste en conditions reelles (le trigger WhatsApp n'est pas executable via les outils MCP)"
+  ]
 }

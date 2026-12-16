@@ -1,0 +1,391 @@
+<title>Bilan Usine à Contenu</title>
+<style>
+  :root {
+    --ink: #161a1f;
+    --ink-soft: #3c4249;
+    --paper: #f6f5f1;
+    --paper-raised: #ffffff;
+    --line: #dddad2;
+    --accent: #1f6f5c;
+    --accent-soft: #e4efe9;
+    --amber: #a85c00;
+    --amber-soft: #f6e9d8;
+    --red: #9c3b2e;
+    --red-soft: #f5e3e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #eeece6;
+      --ink-soft: #b7bcc3;
+      --paper: #14171b;
+      --paper-raised: #1b1f24;
+      --line: #30353b;
+      --accent: #5fb89d;
+      --accent-soft: #1d2d28;
+      --amber: #e0a14b;
+      --amber-soft: #2e2719;
+      --red: #e2847a;
+      --red-soft: #2e201e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #eeece6;
+    --ink-soft: #b7bcc3;
+    --paper: #14171b;
+    --paper-raised: #1b1f24;
+    --line: #30353b;
+    --accent: #5fb89d;
+    --accent-soft: #1d2d28;
+    --amber: #e0a14b;
+    --amber-soft: #2e2719;
+    --red: #e2847a;
+    --red-soft: #2e201e;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.55;
+    padding-inline: 20px;
+    padding-block: 48px;
+  }
+
+  .page {
+    max-width: 840px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  header.masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(32px, 5vw, 44px);
+    line-height: 1.08;
+    margin: 0;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  .masthead p {
+    margin: 0;
+    color: var(--ink-soft);
+    max-width: 62ch;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin-top: 6px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  .meta-row span strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .kpi {
+    background: var(--paper-raised);
+    padding: 18px 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .kpi .value {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 28px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi .label {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .section-head .count {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+    background: var(--paper-raised);
+  }
+
+  thead th {
+    text-align: left;
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    font-weight: 500;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+  }
+
+  tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+
+  td.name {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  td.name .sub {
+    display: block;
+    font-weight: 400;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    margin-top: 2px;
+  }
+
+  td.gain {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  :root[data-theme="dark"] td.gain, @media (prefers-color-scheme: dark) { }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .chip.manquant { background: var(--red-soft); color: var(--red); }
+  .chip.partiel { background: var(--amber-soft); color: var(--amber); }
+  .chip.manuel { background: var(--accent-soft); color: var(--accent); }
+
+  .need {
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  @media (max-width: 480px) {
+    .meta-row { flex-direction: column; gap: 4px; }
+  }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">Bilan de projet — Automatisation IA</div>
+    <h1>Usine à Contenu, du prototype à l'outil d'agence</h1>
+    <p>Ce que le système construit sur n8n + Gemini apporte concrètement aujourd'hui, et ce qu'il reste à brancher pour un usage client en production.</p>
+    <div class="meta-row">
+      <span>Préparé le <strong>16 décembre 2026</strong></span>
+      <span>Périmètre&nbsp;: <strong>Usine à contenu (multi-client) + Tunnel de vente WhatsApp</strong></span>
+      <span>Stack&nbsp;: <strong>n8n · Google Gemini</strong></span>
+    </div>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><span class="value">2</span><span class="label">clients testés en conditions réelles</span></div>
+    <div class="kpi"><span class="value">~2 min</span><span class="label">pour 10 contenus texte + image</span></div>
+    <div class="kpi"><span class="value">0,01–0,04 $</span><span class="label">coût par image générée</span></div>
+    <div class="kpi"><span class="value">3</span><span class="label">Data Tables (clients, contenu, leads)</span></div>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <h2>Ce que le projet apporte</h2>
+      <span class="count">7 avantages</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Avantage</th><th>Ce que ça change concrètement</th><th>Gain</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name">Génération illimitée<span class="sub">texte + image</span></td>
+            <td>Un batch complet (accroche, corps, CTA, visuel) part d'un simple formulaire, sans rédaction manuelle.</td>
+            <td class="gain">Des heures gagnées chaque semaine</td>
+          </tr>
+          <tr>
+            <td class="name">Réutilisable multi-client</td>
+            <td>Un formulaire d'onboarding (niche, produit, douleur, prix) suffit pour servir un nouveau client sans dupliquer le système.</td>
+            <td class="gain">Un seul outil pour toute l'agence</td>
+          </tr>
+          <tr>
+            <td class="name">Coût maîtrisé</td>
+            <td>Texte sur le tier gratuit Gemini, image facturée au centime près.</td>
+            <td class="gain">Marge protégée, même en volume</td>
+          </tr>
+          <tr>
+            <td class="name">Contenu spécifique à la niche</td>
+            <td>Prompt dynamique bâti sur la douleur, le prix et le marché du client, structuré en 4 piliers problème → solution → preuve → objection.</td>
+            <td class="gain">Un message qui parle vraiment au client final</td>
+          </tr>
+          <tr>
+            <td class="name">Traçabilité complète</td>
+            <td>Chaque client, chaque contenu, chaque lead vit dans une Data Table consultable et exportable à tout moment.</td>
+            <td class="gain">Rien ne se perd, tout s'audite</td>
+          </tr>
+          <tr>
+            <td class="name">Qualification de leads 24/7<span class="sub">tunnel de vente WhatsApp</span></td>
+            <td>Chaque message entrant est classé chaud / tiède / froid et reçoit une première réponse automatique.</td>
+            <td class="gain">Aucun prospect ignoré hors horaires</td>
+          </tr>
+          <tr>
+            <td class="name">Prouvé, pas seulement conçu</td>
+            <td>Exécutions réelles vérifiées de bout en bout (génération, image, écriture disque) sur deux profils de clients différents.</td>
+            <td class="gain">Un système qui a déjà tourné, pas une maquette</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Ce qu'il manque avant un usage client réel</h2>
+      <span class="count">8 chantiers</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Intégration / chantier</th><th>Statut</th><th>Ce qu'il faut</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name">Meta Ads<span class="sub">publication et pilotage des campagnes</span></td>
+            <td><span class="chip manquant">Non commencé</span></td>
+            <td class="need">Compte Meta Business + accès à l'API Marketing</td>
+          </tr>
+          <tr>
+            <td class="name">WhatsApp Business Cloud<span class="sub">réception et réponse réelles</span></td>
+            <td><span class="chip manquant">Credential manquante</span></td>
+            <td class="need">App Meta vérifiée + numéro professionnel dédié</td>
+          </tr>
+          <tr>
+            <td class="name">Notifications Gmail</td>
+            <td><span class="chip manquant">Credential manquante</span></td>
+            <td class="need">Connexion OAuth2 Google depuis n8n</td>
+          </tr>
+          <tr>
+            <td class="name">Publication automatique<span class="sub">Instagram, TikTok</span></td>
+            <td><span class="chip manquant">Non commencé</span></td>
+            <td class="need">API officielle de publication ou outil tiers (type Buffer)</td>
+          </tr>
+          <tr>
+            <td class="name">Vidéo / reel généré par IA</td>
+            <td><span class="chip partiel">Image fixe seulement</span></td>
+            <td class="need">Budget dédié (génération vidéo payante, type Veo)</td>
+          </tr>
+          <tr>
+            <td class="name">Paiement en ligne<span class="sub">hors COD</span></td>
+            <td><span class="chip manquant">Non commencé</span></td>
+            <td class="need">PayPal ou plateforme merchant of record (CMI fermé aux nouveaux marchands)</td>
+          </tr>
+          <tr>
+            <td class="name">Suivi commercial avancé</td>
+            <td><span class="chip partiel">Tableau basique</span></td>
+            <td class="need">Un vrai CRM si le volume de leads augmente</td>
+          </tr>
+          <tr>
+            <td class="name">Positionnement, offre, brand book, aimant à prospects…</td>
+            <td><span class="chip manuel">Décisions manuelles</span></td>
+            <td class="need">Choix stratégiques humains, non automatisables</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <span>Usine à Contenu — bilan interne</span>
+    <span>n8n · Google Gemini · Data Tables</span>
+  </footer>
+
+</div>

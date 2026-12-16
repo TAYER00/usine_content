@@ -1,0 +1,26 @@
+{
+  "_note": "Sauvegarde locale condensee (reference rapide, reflete l'etat reel au 2026-12-16 17:30).",
+  "id": "1vxIak6Q4QMB3uBR",
+  "name": "Onboarding client - Usine a contenu",
+  "url": "http://localhost:5678/workflow/1vxIak6Q4QMB3uBR",
+  "description": "Formulaire a remplir une fois par client pour creer/mettre a jour son profil dans la table clients, reutilise par 'Usine a contenu - Multi-client'.",
+  "dataTables": {
+    "clients": "rdWd7TU2MS6UhAJD"
+  },
+  "nodes": [
+    {
+      "name": "Nouveau client",
+      "type": "n8n-nodes-base.formTrigger",
+      "form_fields": ["Nom du client (texte, requis)", "Niche (texte, requis)", "Produit (texte, requis)", "Douleur principale du client (texte long, requis)", "Marche et langue (texte, requis)", "Prix minimum (MAD) (nombre, requis)", "Prix maximum (MAD) (nombre, requis)"]
+    },
+    {
+      "name": "Enregistrer client",
+      "type": "n8n-nodes-base.dataTable",
+      "operation": "upsert sur la table clients, match sur nom_client, colonnes: nom_client, niche, produit, douleur_principale, marche_langue, prix_min, prix_max, statut='actif'"
+    }
+  ],
+  "connections": {
+    "Nouveau client": { "main": [[{ "node": "Enregistrer client", "type": "main", "index": 0 }]] }
+  },
+  "system_requirements": ["Aucune credential requise (Data Table interne n8n)"]
+}

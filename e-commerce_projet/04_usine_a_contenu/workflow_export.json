@@ -1,27 +1,38 @@
 {
+  "_note": "Sauvegarde locale condensee (reference rapide, reflete l'etat reel au 2026-12-16 17:30). Pour re-importer tel quel dans n8n, exporter depuis l'interface (menu du workflow > Download).",
   "id": "2dnTPfNzYOLYOZ0s",
-  "name": "Usine a contenu - Batch hebdo",
+  "name": "Usine a contenu - Multi-client",
   "url": "http://localhost:5678/workflow/2dnTPfNzYOLYOZ0s",
-  "description": "Genere chaque lundi 10 contenus (4 piliers COD Maroc) via Claude, les enregistre dans la Data Table content_calendar pour validation, et notifie par email quand le batch est pret.",
+  "description": "Workflow reutilisable multi-client : formulaire 'Choisir client' -> lookup du profil dans la table clients -> generation IA (Gemini) de contenus marketing (piliers probleme/solution/preuve/objection) adaptes a la niche/produit/prix du client -> generation d'une image par contenu (Gemini) -> sauvegarde disque + Data Table content_calendar (colonne client).",
   "dataTables": {
-    "content_calendar": "XfZs61Cisgkzo8Hz"
+    "content_calendar": "XfZs61Cisgkzo8Hz",
+    "clients": "rdWd7TU2MS6UhAJD"
   },
+  "nodes_summary": [
+    "Choisir client (Form Trigger) -> champs: 'Nom du client' (texte, requis), 'Nombre de contenus' (nombre, defaut 10)",
+    "Chercher client (Data Table get, table clients, filtre nom_client eq)",
+    "Generateur de contenu client (AI Agent) + Google Gemini Chat Model (credential: Google Gemini(PaLM) Api account) + Structured Output Parser -> system prompt dynamique construit a partir du profil client (niche, produit, douleur_principale, marche_langue, prix_min, prix_max), 4 piliers: probleme/solution/preuve/objection",
+    "Un item par contenu (Split Out sur output.contenus)",
+    "Preparer ligne calendrier (Set) -> ajoute date_prevue, visuel, statut='a_valider', client=nom_client",
+    "Generer image (Gemini, resource image/generate, modele gemini-3.1-flash-image-preview, credential partagee) -> cout facture (~1-4 centimes/image, billing Google active requis)",
+    "Enregistrer image sur disque (Read/Write Files from Disk) -> chemin: e-commerce_projet/04_usine_a_contenu/images/<client>_<date>_<pilier>-<index>.png",
+    "Enregistrer dans content_calendar (Data Table upsert, match sur accroche+pilier+client) -> colonnes texte + client + image_path",
+    "Notifier batch pret (Gmail, DESACTIVE - credential Gmail OAuth2 manquante) -> sendTo: issatair6@gmail.com"
+  ],
   "connections": {
-    "Batch hebdo contenu": { "main": [[{ "node": "Generateur de contenu COD", "type": "main", "index": 0 }]] },
-    "Generateur de contenu COD": { "main": [[{ "node": "Un item par contenu", "type": "main", "index": 0 }, { "node": "Notifier batch pret", "type": "main", "index": 0 }]] },
-    "Anthropic Chat Model": { "ai_languageModel": [[{ "node": "Generateur de contenu COD", "type": "ai_languageModel", "index": 0 }]] },
-    "Structured Output Parser": { "ai_outputParser": [[{ "node": "Generateur de contenu COD", "type": "ai_outputParser", "index": 0 }]] },
+    "Choisir client": { "main": [[{ "node": "Chercher client", "type": "main", "index": 0 }]] },
+    "Chercher client": { "main": [[{ "node": "Generateur de contenu client", "type": "main", "index": 0 }]] },
+    "Generateur de contenu client": { "main": [[{ "node": "Un item par contenu", "type": "main", "index": 0 }, { "node": "Notifier batch pret", "type": "main", "index": 0 }]] },
+    "Google Gemini Chat Model": { "ai_languageModel": [[{ "node": "Generateur de contenu client", "type": "ai_languageModel", "index": 0 }]] },
+    "Structured Output Parser": { "ai_outputParser": [[{ "node": "Generateur de contenu client", "type": "ai_outputParser", "index": 0 }]] },
     "Un item par contenu": { "main": [[{ "node": "Preparer ligne calendrier", "type": "main", "index": 0 }]] },
-    "Preparer ligne calendrier": { "main": [[{ "node": "Enregistrer dans content_calendar", "type": "main", "index": 0 }]] }
+    "Preparer ligne calendrier": { "main": [[{ "node": "Generer image (Gemini)", "type": "main", "index": 0 }]] },
+    "Generer image (Gemini)": { "main": [[{ "node": "Enregistrer image sur disque", "type": "main", "index": 0 }]] },
+    "Enregistrer image sur disque": { "main": [[{ "node": "Enregistrer dans content_calendar", "type": "main", "index": 0 }]] }
   },
-  "nodes": [
-    { "id": "9119e320-d242-42d9-86d0-66c627ff9107", "name": "Batch hebdo contenu", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.4, "position": [240, 300], "parameters": { "rule": { "interval": [{ "field": "weeks", "weeksInterval": 1, "triggerAtDay": [1], "triggerAtHour": 8, "triggerAtMinute": 0 }] } } },
-    { "id": "50163e07-e108-48fb-9794-be58c69e5e99", "name": "Generateur de contenu COD", "type": "@n8n/n8n-nodes-langchain.agent", "typeVersion": 3.1, "position": [540, 300], "parameters": { "promptType": "define", "text": "Genere le batch de 10 contenus pour cette semaine, selon tes instructions systeme.", "hasOutputParser": true, "options": { "systemMessage": "Voir system_prompt.md dans ce dossier" } } },
-    { "id": "671a5810-d46c-42d0-90a0-b5795530be41", "name": "Anthropic Chat Model", "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic", "typeVersion": 1.6, "position": [540, 480], "parameters": { "options": { "temperature": 0.4 } }, "credentials": "a brancher: Anthropic API key" },
-    { "id": "7af3d413-4f0f-4ecf-bdf6-841242974dd6", "name": "Structured Output Parser", "type": "@n8n/n8n-nodes-langchain.outputParserStructured", "typeVersion": 1.3, "position": [700, 480], "parameters": { "schemaType": "fromJson", "jsonSchemaExample": "{ \"contenus\": [ { \"pilier\": \"education\", \"accroche\": \"...\", \"corps\": \"...\", \"cta\": \"...\", \"direction_visuelle\": \"...\" } ] }" } },
-    { "id": "a48cae6a-7f21-4b74-ab6a-28bfd6e40e3b", "name": "Un item par contenu", "type": "n8n-nodes-base.splitOut", "typeVersion": 1.1, "position": [840, 220], "parameters": { "fieldToSplitOut": "contenus" } },
-    { "id": "839ecaa0-9047-457f-b0ab-99789d832214", "name": "Preparer ligne calendrier", "type": "n8n-nodes-base.set", "typeVersion": 3.5, "position": [1040, 220], "parameters": { "mode": "manual", "includeOtherFields": true, "assignments": { "assignments": [{ "id": "date_prevue", "name": "date_prevue", "value": "={{ $now.plus({ days: $itemIndex }).toISODate() }}", "type": "string" }, { "id": "visuel", "name": "visuel", "value": "={{ $json.direction_visuelle }}", "type": "string" }, { "id": "statut", "name": "statut", "value": "a_valider", "type": "string" }] } } },
-    { "id": "033feddd-24f8-4331-9daf-8d8c1229e549", "name": "Enregistrer dans content_calendar", "type": "n8n-nodes-base.dataTable", "typeVersion": 1.1, "position": [1240, 220], "parameters": { "resource": "row", "operation": "upsert", "dataTableId": { "__rl": true, "mode": "id", "value": "XfZs61Cisgkzo8Hz", "cachedResultName": "content_calendar" }, "matchType": "allConditions", "filters": { "conditions": [{ "keyName": "accroche", "condition": "eq", "keyValue": "={{ $json.accroche }}" }, { "keyName": "pilier", "condition": "eq", "keyValue": "={{ $json.pilier }}" }] }, "columns": { "mappingMode": "defineBelow", "value": { "date_prevue": "={{ $json.date_prevue }}", "pilier": "={{ $json.pilier }}", "accroche": "={{ $json.accroche }}", "corps": "={{ $json.corps }}", "cta": "={{ $json.cta }}", "visuel": "={{ $json.visuel }}", "statut": "={{ $json.statut }}" } } } },
-    { "id": "e2d61c25-44f1-4841-b2e6-44b47e72ec77", "name": "Notifier batch pret", "type": "n8n-nodes-base.gmail", "typeVersion": 2.2, "position": [840, 420], "parameters": { "resource": "message", "operation": "send", "sendTo": "A REMPLIR: ton adresse email de notification", "subject": "={{ $json.contenus.length }} nouveaux contenus prets a valider", "message": "(voir n8n pour le texte complet)", "options": { "appendAttribution": false } }, "credentials": "a brancher: Gmail OAuth2" }
+  "system_requirements": [
+    "Credential Google Gemini(PaLM) Api (facturation activee) assignee a 'Google Gemini Chat Model' et 'Generer image (Gemini)'",
+    "Variable d'environnement N8N_RESTRICT_FILE_ACCESS_TO=C:\\Users\\USER\\Downloads\\ecom (sinon 'Enregistrer image sur disque' echoue avec 'Access to the file is not allowed')",
+    "Credential Gmail OAuth2 pour reactiver 'Notifier batch pret' (actuellement desactive)"
   ]
 }
