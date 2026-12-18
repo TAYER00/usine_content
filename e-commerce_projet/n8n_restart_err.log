@@ -1,0 +1,4 @@
+(node:23784) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-18T11:23:46.620Z [Rudder] error: Response error code: ENOTFOUND
+2026-12-18T11:23:47.079Z [Rudder] error: Error: ENOTFOUND

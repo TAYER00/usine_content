@@ -1,4 +1,4 @@
-﻿Last session crashed
+Last session crashed
 Initializing n8n process
 n8n ready on ::, port 5678
 n8n Task Broker ready on 127.0.0.1, port 5679
@@ -12,12 +12,12 @@ There are deprecations related to your n8n setup. Please take the recommended ac
  - N8N_COMPRESSION_NODE_MAX_ZIP_ENTRIES -> The default for this variable will be reduced from 5000 to 1000 in a future version. Set it explicitly to keep your current limit.
  - The n8n npm package is deprecated since v3. This 2.x line only receives security fixes. Run n8n with our one-line Docker install instead. See https://docs.n8n.io/deploy/host-n8n
 
-[license SDK] cert state: expiresAt=2026-12-26T12:52:14.880Z terminatesAt=2051-12-10T12:07:32.442Z issuedAt=2026-12-16T12:52:14.976Z msToExpiry=849138760 msToTermination=788382456322 isValid=true isRenewalDue=false detachedEntitlementsCount=0 entitlements=1 enabledFeatures=6
+[license SDK] cert state: expiresAt=2026-12-26T12:52:14.880Z terminatesAt=2051-12-10T12:07:32.442Z issuedAt=2026-12-16T12:52:14.976Z msToExpiry=773586549 msToTermination=788306904111 isValid=true isRenewalDue=false detachedEntitlementsCount=0 entitlements=1 enabledFeatures=6
 [license SDK] Skipping renewal on init: license cert is not due for renewal
 Instance registered
 Cluster aligned on version 2.50.14
 Discovered 4 cluster checks
-Registered runner "JS Task Runner" (QNx1Z1TghF3a4bXci5iy4) 
+Registered runner "JS Task Runner" (AUARjGXvpxMxCf9W37PNI) 
 Sandbox: enabled=false provider=n8n-sandbox (from env)
 Version: 2.50.14
 Building workflow dependency index...
@@ -27,25 +27,14 @@ Editor is now accessible via:
 http://localhost:5678
 Finished building workflow dependency index. Processed 0 draft workflows, 0 published workflows, 0 unpublished workflows.
 Telemetry event "Instance started" carries no user_id, so PostHog drops it. Pass user_id in the event properties at the emit site.
-node.exe : (node:24560) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use 
-Object.assign() instead.
-Au caractère Ligne:3 : 1
-+ & "C:\Program Files\nodejs\node.exe" "C:\Users\USER\AppData\Roaming\n ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: ((node:24560) [D...sign() instead.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-(Use `node --trace-deprecation ...` to show where the warning was created)
+Refresh token rotated and new access token issued
+Refresh token rotated and new access token issued
 Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
-Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurrency limit
-Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
-2026-12-16T20:02:35.819Z [Rudder] error: Response error code: ENOTFOUND
-2026-12-16T20:02:35.822Z [Rudder] error: Error: ENOTFOUND
 getaddrinfo ENOTFOUND telemetry.n8n.io
 Error: getaddrinfo ENOTFOUND telemetry.n8n.io
     at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:1684:24)
     at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:5221:25)
-    at RedirectableRequest.emit (node:events:521:24)
+    at RedirectableRequest.emit (node:events:509:28)
     at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
     at ClientRequest.emit (node:events:509:28)
     at emitErrorEvent (node:_http_client:112:11)
@@ -62,3 +51,7 @@ getaddrinfo ENOTFOUND telemetry.n8n.io
 Error: getaddrinfo ENOTFOUND telemetry.n8n.io
     at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
 
+Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Pruning old insights data
+Refresh token rotated and new access token issued
+Community package installed: n8n-nodes-cloudinary
