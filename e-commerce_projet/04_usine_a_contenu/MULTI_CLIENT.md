@@ -32,13 +32,18 @@ e-commerce COD (agence), pas seulement un seul business.
 
    Chaque contenu est enregistre dans `content_calendar` avec une colonne
    `client`, et son image generee est nommee `<client>_<date>_<pilier>-<index>.png`
-   dans `e-commerce_projet/04_usine_a_contenu/images/`.
+   dans `e-commerce_projet/04_usine_a_contenu/images/`. Le fichier local reste
+   la source de verite ; voir `CLOUDINARY.md` pour obtenir une URL publique
+   (`secure_url`) et l'enregistrer dans la colonne `image_url` de `content_calendar`.
 
 ## Donnees partagees entre clients
 
 - Table `clients` : un profil par client (niche, produit, douleur, marche, prix).
 - Table `content_calendar` : tous les contenus de tous les clients, distingues
   par la colonne `client`. Filtrer par client avant de publier.
+- Cloudinary : un seul espace (`jfs3bglh`) pour tous les clients, organise par
+  dossier `usine-a-contenu` et `public_id` derive du nom de fichier. Le secret
+  Cloudinary est dans le `.env` local, jamais dans la Data Table.
 
 ## Ce qui reste specifique a UN client (pas encore generalise)
 

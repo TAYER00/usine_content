@@ -2,3 +2,7 @@
 (Use `node --trace-deprecation ...` to show where the warning was created)
 2026-12-18T11:23:46.620Z [Rudder] error: Response error code: ENOTFOUND
 2026-12-18T11:23:47.079Z [Rudder] error: Error: ENOTFOUND
+2026-12-18T20:08:18.935Z [Rudder] error: Response error code: ENOTFOUND
+2026-12-18T20:08:18.937Z [Rudder] error: Error: ENOTFOUND
+2026-12-21T09:54:48.270Z [Rudder] error: Response error code: ENOTFOUND
+2026-12-21T09:54:48.273Z [Rudder] error: Error: ENOTFOUND

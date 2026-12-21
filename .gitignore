@@ -1,0 +1,4 @@
+.env
+**/.env
+cloudinary_manifest.json
+**/cloudinary_manifest.json

@@ -21,7 +21,20 @@ noeuds correspondants.
 - Une fois connecte, remplir le champ "Ton adresse email de notification" (placeholder)
   dans ces deux noeuds avec l'adresse qui doit recevoir les alertes.
 
-## 3. WhatsApp Business Cloud (Meta)
+## 3. Cloudinary (hebergement des visuels)
+- Utilise par : `cloudinary-upload.js` dans `04_usine_a_contenu/` et, apres
+  branchement manuel, le noeud Code d'upload du workflow "Usine a contenu".
+- Configuration : copier `04_usine_a_contenu/.env.example` vers `.env` puis
+  renseigner `CLOUDINARY_URL=cloudinary://<api_key>:<api_secret>@<cloud_name>`.
+  Le fichier `.env` est ignore par git et ne doit jamais etre partage.
+- Verification sans reseau : `node cloudinary-upload.js --self-test` puis
+  `--dry-run` depuis `04_usine_a_contenu/`.
+- Pour n8n : declarer la meme variable d'environnement cote serveur n8n et
+  redemarrer ; le workflow ne lit aucune cle en dur. Voir `CLOUDINARY.md`.
+- Verifie : `--self-test` OK et un upload reel a reussi depuis cette machine.
+  Le noeud n8n reste a brancher manuellement dans le workflow (API n8n en 401).
+
+## 4. WhatsApp Business Cloud (Meta)
 - Le setup le plus long : necessite un compte Meta Business + une app WhatsApp Business
   Cloud verifiee, et un numero de telephone professionnel rattache.
 - Deux credentials distinctes dans n8n :

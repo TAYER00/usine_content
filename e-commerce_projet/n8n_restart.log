@@ -55,3 +55,243 @@ Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurren
 Pruning old insights data
 Refresh token rotated and new access token issued
 Community package installed: n8n-nodes-cloudinary
+Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:1684:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:5221:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:7293:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+Caused by: Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Scheduler pass "owner reconciliation" tick dropped; 1 of 1 passes in flight at the concurrency limit
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:1577:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4792:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:241:5)
+    at httpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:202:10)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at paginatedRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\utils\strapi-utils.ts:90:15)
+    at McpRegistryApiClient.fetchServersMetadata (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry-api.client.ts:53:10)
+
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Error fetching from Strapi API (https://api.n8n.io/api/mcp-servers): getaddrinfo ENOTFOUND api.n8n.io
+A system task run failed
+Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Pruning old insights data
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:1577:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4792:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:241:5)
+    at httpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:202:10)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at paginatedRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\utils\strapi-utils.ts:90:15)
+    at McpRegistryApiClient.fetchServersMetadata (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry-api.client.ts:53:10)
+
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Error fetching from Strapi API (https://api.n8n.io/api/mcp-servers): getaddrinfo ENOTFOUND api.n8n.io
+A system task run failed
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:1684:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:5221:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:7293:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+Caused by: Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Inbound authentication denied
+Authorization failed - please check your credentials
+Request failed with status code 401
+AxiosError: Request failed with status code 401
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at IncomingMessage.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at IncomingMessage.emit (node:events:521:24)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:241:5)
+    at httpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:202:10)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\outbound-request.ts:17:9)
+    at ExecuteSingleContext.httpRequestWithAuthentication (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\authentication.ts:201:12)
+
+Refresh token rotated and new access token issued
+Bad request - please check your parameters
+400 - {"error":{"message":"Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","type":"GraphMethodException","code":100,"error_subcode":33,"fbtrace_id":"AoKl2gIL5Z22Kep4rdetCpf"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
+Bad request - please check your parameters
+400 - {"error":{"message":"(#100) The parameter image_url is required","code":100,"type":"OAuthException","fbtrace_id":"AWgkrM311BGqNCCr4oXS1Zq"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
+Bad request - please check your parameters
+400 - {"error":{"message":"(#100) The parameter image_url is required","code":100,"type":"OAuthException","fbtrace_id":"A5f8d7ND08wEjOCKP-9DegC"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
+Bad request - please check your parameters
+400 - {"error":{"message":"Media ID is not available","code":9007,"type":"OAuthException","error_subcode":2207027,"is_transient":false,"error_user_msg":"Le contenu n’est pas prêt à être publié, patientez un peu","error_user_title":"Impossible de publier","fbtrace_id":"AVmfDZ02h5rtvPVTdpmU-cW"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
+Refresh token rotated and new access token issued
+Bad request - please check your parameters
+400 - {"error":{"message":"Media ID is not available","code":9007,"type":"OAuthException","error_subcode":2207027,"is_transient":false,"error_user_msg":"Le contenu n’est pas prêt à être publié, patientez un peu","error_user_title":"Impossible de publier","fbtrace_id":"ADJVBlaT6sWvsoV-pCiHD_V"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
+Bad request - please check your parameters
+400 - {"error":{"message":"Media ID is not available","code":9007,"type":"OAuthException","error_subcode":2207027,"is_transient":false,"error_user_msg":"Le contenu n’est pas prêt à être publié, patientez un peu","error_user_title":"Impossible de publier","fbtrace_id":"A7KiNFKYNK_qSTkjsg24hyM"}}
+AxiosError: Request failed with status code 400
+    at settle (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:2530:12)
+    at BrotliDecompress.handleStreamEnd (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4772:11)
+    at BrotliDecompress.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1736:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:103:6)
+    at executeLegacyRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\legacy-request.ts:57:10)
+    at Object.requestLegacy (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:229:13)
+    at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
+
