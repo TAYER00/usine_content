@@ -1,3 +1,11 @@
+### Si tu veux changer le style de contenue generer va sur :
+
+- Workflow : Usine a contenu - Multi-client
+- Nœud du ton/style texte : Generateur de contenu client → champ System Message (dans Options)
+- Nœud du style visuel : Generer image (Gemini) → champ Prompt
+
+
+
 ### **Pour rendre c projet multi client et prés pour products :**
 
 En bref : partiellement oui, pas encore complet.
@@ -11,7 +19,6 @@ En bref : partiellement oui, pas encore complet.
 
 
 ### **une base solide pour le log terme et qui accepetera des amelioration**
-
 
 Oui. En bref :
 
