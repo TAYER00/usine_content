@@ -295,3 +295,89 @@ AxiosError: Request failed with status code 400
     at proxyRequestToAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\legacy-request-adapter.ts:36:9)
     at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\n8n-core\src\execution-engine\node-execution-context\utils\request-helpers\factory.ts:165:11)
 
+Scheduler pass "owner reconciliation" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Scheduler pass "executor" tick dropped; 1 of 1 passes in flight at the concurrency limit
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:1577:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4792:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:241:5)
+    at httpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:202:10)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at paginatedRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\utils\strapi-utils.ts:90:15)
+    at McpRegistryApiClient.fetchServersMetadata (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry-api.client.ts:53:10)
+
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Error fetching from Strapi API (https://api.n8n.io/api/mcp-servers): getaddrinfo ENOTFOUND api.n8n.io
+A system task run failed
+Scheduler pass "reaper" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
+Scheduler pass "materializer" tick dropped; 1 of 1 passes in flight at the concurrency limit
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:1577:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:4792:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:52:10)
+    at invokeWithChallengeAuth (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:30:10)
+    at invokeAxios (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:10:10)
+    at sendHttpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:241:5)
+    at httpRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:202:10)
+    at Object.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at paginatedRequest (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\utils\strapi-utils.ts:90:15)
+    at McpRegistryApiClient.fetchServersMetadata (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry-api.client.ts:53:10)
+
+getaddrinfo ENOTFOUND api.n8n.io
+Error: getaddrinfo ENOTFOUND api.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Error fetching from Strapi API (https://api.n8n.io/api/mcp-servers): getaddrinfo ENOTFOUND api.n8n.io
+A system task run failed
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at AxiosError.from (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:1684:24)
+    at RedirectableRequest.handleRequestError (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:5221:25)
+    at RedirectableRequest.emit (node:events:521:24)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\follow-redirects\index.js:56:24)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:112:11)
+    at TLSSocket.socketErrorListener (node:_http_client:745:5)
+    at TLSSocket.emit (node:events:521:24)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\USER\AppData\Roaming\npm\node_modules\n8n\node_modules\axios\dist\node\axios.cjs:7293:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+Caused by: Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+getaddrinfo ENOTFOUND telemetry.n8n.io
+Error: getaddrinfo ENOTFOUND telemetry.n8n.io
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:111:26)
+
+Skipped invalid MCP registry entries
+Pruning old insights data

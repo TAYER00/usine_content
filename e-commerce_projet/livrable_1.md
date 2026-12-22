@@ -1,8 +1,31 @@
+
+
+### l'ordre réel, avec corrections :
+
+1. Onboarding client — niche, produit, douleur, marché, prix (❌ "pages d'inspiration" n'existe pas encore — c'est la veille concurrents, mise de côté, pas construite)
+2. Lancer un batch — choisir le client + nombre de contenus → génération auto (texte + image)
+3. Dashboard — valider ou rejeter chaque contenu (image visible)
+4. Publication automatique — pas de "titre" généré séparément : c'est une légende (accroche + corps + CTA, déjà écrite par l'IA à l'étape 2) qui part directement sur Instagram, après sync (5 min) + planning n8n (10 min)
+
+
+
+
+
+
+
+
+
 ### Si tu veux changer le style de contenue generer va sur :
 
 - Workflow : Usine a contenu - Multi-client
 - Nœud du ton/style texte : Generateur de contenu client → champ System Message (dans Options)
 - Nœud du style visuel : Generer image (Gemini) → champ Prompt
+
+#### exact
+
+- Hooks (contenu) : workflow Usine a contenu - Multi-client (2dnTPfNzYOLYOZ0s) → nœud Generateur de contenu client (System Message). Renforce la règle de accroche (= hook) ; optionnel : ajouter un champ hook dans le Structured Output Parser.
+- Hashtags + emojis (texte publié) : workflow Publier sur Instagram - Contenu valide (guKAcXwTJB8mmZ48) → nœud Creer conteneur media (Graph API) > champ caption (aujourd’hui = accroche + corps + cta).
+- Option propre : générer hashtags/emojis dans Generateur de contenu client (nouveau champ du schema) puis les insérer dans caption côté publication.
 
 
 
