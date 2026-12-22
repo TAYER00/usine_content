@@ -29,6 +29,25 @@
 
 
 
+
+Oui, en partie. Voici le parcours complet, étape par étape :
+
+
+      Étape	                                                                 Faite par	                                                                Comment
+
+1. Profil client (produit, niche, douleur, prix)	❌ Le formulaire d'onboarding	Saisi une fois par client, enregistré dans la table clients
+2. Adaptation au client	                                    ✅ Automatique                   	Le prompt reprend le produit, la niche, le marché et le prix de chaque client
+3. Pilier et angle (hook)	                                    ✅ L'IA	                                Problème, solution, preuve ou objection, avec l'angle psychologique
+4. Accroches A/B	                                                     ✅ L'IA	                                  Deux formulations du même angle, à tester l'une contre l'autre
+5. Corps du texte et CTA	                                    ✅ L'IA	                                  3 à 5 phrases, puis un appel à l'action adapté au COD
+6. Direction visuelle et image	                             ✅ L'IA	                                 Gemini décrit puis génère l'image, hébergée ensuite sur Cloudinary
+7. Calendrier de publication	                          ❌ Une formule fixe	                    Aujourd'hui + 1 jour par contenu, sans choix d'heure ni de jour
+8. Validation	                                                   ❌ Un humain	                            Dans le dashboard, mais il n'est pas relié à n8n : les nouveaux contenus n'y arrivent pas seuls
+9. Publication Instagram	                                   ⚠️ Automatique, non testée	     Le workflow existe et il est actif, mais aucun contenu n'a été validé ni publié pendant le test
+10. Suivi des résultats	                                          ❌ Absent	                                    Aucun retour (vues, messages, ventes) ne vient améliorer les contenus suivants
+
+
+
 ### **Pour rendre c projet multi client et prés pour products :**
 
 En bref : partiellement oui, pas encore complet.
